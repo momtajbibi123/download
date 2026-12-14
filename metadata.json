@@ -1,0 +1,6 @@
+{
+  "name": "DroidVault — Verified Android APK Repository",
+  "description": "Browse, verify, and download clean Android APK releases across productivity, tools, education, and games with real-time version tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
